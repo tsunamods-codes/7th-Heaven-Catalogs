@@ -1366,18 +1366,18 @@ Updated Sailor Barret model.</ReleaseNotes>
       <Author>Kuraudo</Author>
       <Link>https://forums.qhimm.com/index.php?topic=21345.0</Link>
       <LatestVersion>
-        <Link>iros://GDrive/1uYY2FmW5Ju0zyWflUSS9Zpxpppi6tUfT</Link>
-        <Version>1.83</Version>
-        <ReleaseDate>2026-11-08</ReleaseDate>
+        <Link>iros://GDrive/1h64Cfv6-0F1xSQajo_ioTWvMA-11TRzc</Link>
+        <Version>1.84</Version>
+        <ReleaseDate>2026-12-05</ReleaseDate>
         <CompatibleGameVersions>All</CompatibleGameVersions>
         <PreviewImage>https://i.imgur.com/9QHdwR7.jpeg</PreviewImage>
-        <ReleaseNotes>Added GameLanguage compatibility. Optic Blast discontinued due to 7H/FFNx having its own impementation, UWback discontinued.</ReleaseNotes>
-        <DownloadSize>300379</DownloadSize>
+        <ReleaseNotes>Added Ruby Weapon HD world model. Gardening.</ReleaseNotes>
+        <DownloadSize>88306</DownloadSize>
       </LatestVersion>
       <Name>Nitpick</Name>
       <Category>User Interface</Category>
       <Description>This mod gives you access to some niche options and fixes a few minor details. This includes the fixed backgrounds for Seventh Heaven bar sign, Midgar 5 truck label, Sector 5 gate number, Corel Prison sign, black materia shape, Red XIII's portrait etc. It also offers a range of add-ons, including the option to change the background on the title screen and on the credits screen, a disc change screen homage. Listen to music during the title screen and more!&#xD;
-	  Additional Authors: Aavock, Cae Lumen, Satsuki, L@zar0, Dangarfield, Kaldarasha, Grimmy, Jusete</Description>
+	  Additional Authors: Aavock, Cae Lumen, Satsuki, L@zar0, Dangarfield, Kaldarasha, Grimmy</Description>
       <Tags>
         <string>Nitpick</string>
         <string>User Interface</string>
