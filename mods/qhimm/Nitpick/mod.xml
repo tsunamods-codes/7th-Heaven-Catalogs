@@ -4,18 +4,20 @@
   <Author>Kuraudo</Author>
   <Link>https://forums.qhimm.com/index.php?topic=21345.0</Link>
   <LatestVersion>
-    <Link>iros://GDrive/1h64Cfv6-0F1xSQajo_ioTWvMA-11TRzc</Link>
-    <Version>1.84</Version>
-    <ReleaseDate>2026-12-05</ReleaseDate>
+    <Link>iros://GDrive/1YzpewRay8ZvaFa9bCzF6VOkuvS5-vHQq</Link>
+    <Version>2.0</Version>
+    <ReleaseDate>2026-12-09</ReleaseDate>
     <CompatibleGameVersions>All</CompatibleGameVersions>
     <PreviewImage>https://i.imgur.com/9QHdwR7.jpeg</PreviewImage>
-    <ReleaseNotes>Added Ruby Weapon HD world model. Gardening.</ReleaseNotes>
+    <ReleaseNotes>Added compatibility with the Cosmos Limit Break mod; added Pixelback support for the PSX Mode; added Battle Marker options.</ReleaseNotes>
     <DownloadSize>88306</DownloadSize>
   </LatestVersion>
   <Name>Nitpick</Name>
   <Category>User Interface</Category>
-  <Description>This mod gives you access to some niche options and fixes a few minor details. This includes the fixed backgrounds for Seventh Heaven bar sign, Midgar 5 truck label, Sector 5 gate number, Corel Prison sign, black materia shape, Red XIII's portrait etc. It also offers a range of add-ons, including the option to change the background on the title screen and on the credits screen, a disc change screen homage. Listen to music during the title screen and more!&#xD;
-	  Additional Authors: Aavock, Cae Lumen, Satsuki, L@zar0, Dangarfield, Kaldarasha, Grimmy</Description>
+  <Description>This mod gives you access to some niche options and fixes a few minor details. These include fixes for Seventh Heaven bar sign, Midgar 5 truck label, Sector 5 gate number, Corel prison sign, black materia shape, Red XIII's portrait, etc. It also offers a range of add-ons, including options to change the title screen and credits screen backgrounds, the latter as a homage to the original disc change screen, listen to music on the title screen, and more!&#xD; 
+    -Currently only works with Canary. Update it in 7H General Settings, 7H/FFNx, Canary, Save&#xD;
+    -Background fixes are now compatible with the Cosmos Limit Break mod&#xD;
+	  Additional Authors: Aavock, Cae Lumen, Satsuki, L@zar0, Kaldarasha, Grimmy</Description>
   <Tags>
     <string>Nitpick</string>
     <string>User Interface</string>
