@@ -4,18 +4,18 @@
   <Author>Kuraudo</Author>
   <Link>https://forums.qhimm.com/index.php?topic=21616.0</Link>
   <LatestVersion>
-    <Link>iros://GDrive/1OyYGMMmDV1rIUEj55DbPDxroP9chaVUb</Link>
-    <Version>1.01</Version>
-    <ReleaseDate>2026-12-07</ReleaseDate>
+    <Link>iros://GDrive/1dgDFJJK6VMPvzHIeshc4YoMuTBa6FdAF</Link>
+    <Version>1.02</Version>
+    <ReleaseDate>2026-12-08</ReleaseDate>
     <CompatibleGameVersions>All</CompatibleGameVersions>
     <PreviewImage>https://i.imgur.com/DgWNtiX.png</PreviewImage>
-    <ReleaseNotes>Minor fix.</ReleaseNotes>
-    <DownloadSize>623</DownloadSize>
+    <ReleaseNotes>Added optional fixes for SYW Unified.</ReleaseNotes>
+    <DownloadSize>13161</DownloadSize>
   </LatestVersion>
   <Name>SAC Heart Fix</Name>
   <Category>User Interface</Category>
-  <Description>Resolves UI glyph incompatibility between Shinra Archaeology Cut and SYW Unified UI. Corrects the heart icon displayed in dialogue, which would otherwise appear as a British pound symbol. Requires SYW Unified UI.
-Original SYW Unified UI authors: Aavock, Satsuki_Yatoshi, jtd</Description>
+  <Description>Fixes the heart icon displaying as a British pound symbol in dialogue when using Shinra Archaeology Cut with SYW Unified UI. Requires SYW Unified UI. Also includes optional fixes for SYW Unified Spell Textures and SYW Unified Battle Textures.
+ Original SYW Unified authors: Satsuki_Yatoshi, Aavock, jtd, Kela51</Description>
   <Tags>
     <string>User Interface</string>
   </Tags>
