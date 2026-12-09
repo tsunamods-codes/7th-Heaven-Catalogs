@@ -4,13 +4,13 @@
   <Author>Kuraudo</Author>
   <Link>https://forums.qhimm.com/index.php?topic=21616.0</Link>
   <LatestVersion>
-    <Link>iros://GDrive/1dgDFJJK6VMPvzHIeshc4YoMuTBa6FdAF</Link>
-    <Version>1.02</Version>
-    <ReleaseDate>2026-12-08</ReleaseDate>
+    <Link>iros://GDrive/1OZ2ArSKp5AFDU3syHecs-RYVg7xqw0B5</Link>
+    <Version>1.03</Version>
+    <ReleaseDate>2026-12-09</ReleaseDate>
     <CompatibleGameVersions>All</CompatibleGameVersions>
     <PreviewImage>https://i.imgur.com/DgWNtiX.png</PreviewImage>
     <ReleaseNotes>Added optional fixes for SYW Unified.</ReleaseNotes>
-    <DownloadSize>13161</DownloadSize>
+    <DownloadSize>2975</DownloadSize>
   </LatestVersion>
   <Name>SAC Heart Fix</Name>
   <Category>User Interface</Category>
