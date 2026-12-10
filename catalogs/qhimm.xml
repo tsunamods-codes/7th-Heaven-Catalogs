@@ -1663,18 +1663,18 @@ Updated Sailor Barret model.</ReleaseNotes>
       <Author>Kuraudo</Author>
       <Link>https://forums.qhimm.com/index.php?topic=21616.0</Link>
       <LatestVersion>
-        <Link>iros://GDrive/1OZ2ArSKp5AFDU3syHecs-RYVg7xqw0B5</Link>
-        <Version>1.03</Version>
-        <ReleaseDate>2026-12-09</ReleaseDate>
+        <Link>iros://GDrive/1mSrnF9xhEzstpVlmBcG9uSqR6ZvVxMrc</Link>
+        <Version>1.04</Version>
+        <ReleaseDate>2026-12-10</ReleaseDate>
         <CompatibleGameVersions>All</CompatibleGameVersions>
         <PreviewImage>https://i.imgur.com/DgWNtiX.png</PreviewImage>
-        <ReleaseNotes>Added optional fixes for SYW Unified.</ReleaseNotes>
-        <DownloadSize>2975</DownloadSize>
+        <ReleaseNotes>Minor fix.</ReleaseNotes>
+        <DownloadSize>624</DownloadSize>
       </LatestVersion>
       <Name>SAC Heart Fix</Name>
       <Category>User Interface</Category>
-      <Description>Fixes the heart icon displaying as a British pound symbol in dialogue when using Shinra Archaeology Cut with SYW Unified UI. Requires SYW Unified UI. Also includes optional fixes for SYW Unified Spell Textures and SYW Unified Battle Textures.
- Original SYW Unified authors: Satsuki_Yatoshi, Aavock, jtd, Kela51</Description>
+      <Description>Fixes the heart icon displaying as a British pound symbol in dialogue when using Shinra Archaeology Cut with SYW Unified UI. Requires SYW Unified UI.
+ Original SYW Unified authors: Satsuki_Yatoshi, Aavock, jtd</Description>
       <Tags>
         <string>User Interface</string>
       </Tags>
