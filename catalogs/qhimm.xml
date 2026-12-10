@@ -1366,13 +1366,13 @@ Updated Sailor Barret model.</ReleaseNotes>
       <Author>Kuraudo</Author>
       <Link>https://forums.qhimm.com/index.php?topic=21345.0</Link>
       <LatestVersion>
-        <Link>iros://GDrive/1YzpewRay8ZvaFa9bCzF6VOkuvS5-vHQq</Link>
-        <Version>2.0</Version>
-        <ReleaseDate>2026-12-09</ReleaseDate>
+        <Link>iros://GDrive/1KQAlp4n_4TIusR67IJRCf5B8tTW5knLL</Link>
+        <Version>2.01</Version>
+        <ReleaseDate>2026-12-10</ReleaseDate>
         <CompatibleGameVersions>All</CompatibleGameVersions>
         <PreviewImage>https://i.imgur.com/9QHdwR7.jpeg</PreviewImage>
-        <ReleaseNotes>Added compatibility with the Cosmos Limit Break mod; added Pixelback support for the PSX Mode; added Battle Marker options.</ReleaseNotes>
-        <DownloadSize>88306</DownloadSize>
+        <ReleaseNotes>Added SYW Unified Battle and Spell Textures fix.</ReleaseNotes>
+        <DownloadSize>123440</DownloadSize>
       </LatestVersion>
       <Name>Nitpick</Name>
       <Category>User Interface</Category>
