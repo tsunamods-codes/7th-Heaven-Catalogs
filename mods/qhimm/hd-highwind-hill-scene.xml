@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<Mod>
+  <ID>f4c9a2e1-6d38-4b7f-8a15-3e9c7d2b0f4a</ID>
+  <Author>InkBlack</Author>
+  <LatestVersion>
+    <Link>iros://GDrive/14emBJ4bhBDBbL0nzBCMMO5BtRSw_ONb_</Link>
+    <Version>1.00</Version>
+    <ReleaseDate>2026-12-10</ReleaseDate>
+    <CompatibleGameVersions>All</CompatibleGameVersions>
+    <ReleaseNotes>Initial release. Place above your main field texture pack. Not compatible with Cosmos Limit Break (widescreen).</ReleaseNotes>
+    <DownloadSize>19289</DownloadSize>
+  </LatestVersion>
+  <Name>HD Highwind Hill Scene</Name>
+  <Category>Field Textures</Category>
+  <Description>Remasters Cloud and Tifa's scene under the Highwind (hill_00–hill_05, 4x .dds). Built from vanilla Palmer exports, AI upscaling/edits (Nano Banana), and GIMP cleanup—no assets from other mods. Place above your main field texture pack.</Description>
+  <Tags>
+    <string>Field Textures</string>
+    <string>Backgrounds</string>
+  </Tags>
+</Mod>
