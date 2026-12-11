@@ -5,11 +5,11 @@
   <Link>https://discord.gg/tsunamods-community-277610501721030656</Link>
   <LatestVersion>
     <Link>iros://Url/https$gp-mc.net/tsunamods/echo-s-7/latest_full/Echo-s.iro</Link>
-    <Version>1.24</Version>
-    <ReleaseDate>2026-07-19</ReleaseDate>
+    <Version>1.25</Version>
+    <ReleaseDate>2026-12-11</ReleaseDate>
     <CompatibleGameVersions>All</CompatibleGameVersions>
     <PreviewImage>https://tsunamods.7thheaven.rocks/preview/Echo-SFix.gif</PreviewImage>
-    <ReleaseNotes>-Replace placeholder line</ReleaseNotes>
+    <ReleaseNotes>-Fix opening FMV issue</ReleaseNotes>
     <DownloadSize>3307496</DownloadSize>
   </LatestVersion>
   <Name>[Tsunamods] Echo-S</Name>
