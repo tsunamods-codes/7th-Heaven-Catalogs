@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod>
+  <ID>a1b2c3d4-e5f6-4789-a012-3456789abcde</ID>
+  <Name>HD Nibelheim Photo</Name>
+  <Author>InkBlack</Author>
+  <Category>Field Textures</Category>
+  <Description>Remastered flashback photo of Zack, Tifa and Sephiroth. Made with Nano Banana 3 via Gemini. Tested in Widescreen. Of course this mod needs priority.
+
+Might also work in 4x3 but I didn't test it. At worst it's a little squished.</Description>
+  <LatestVersion>
+    <Link>iros://GDrive/1NSkYhuGQsnPQDate9x3O0YeuEnszargw</Link>
+    <Version>1.00</Version>
+    <ReleaseDate>2026-12-05</ReleaseDate>
+    <CompatibleGameVersions>All</CompatibleGameVersions>
+    <DownloadSize>1787</DownloadSize>
+  </LatestVersion>
+  <Link>https://forums.qhimm.com/index.php?topic=31695.msg304810#msg304810</Link>
+  <Tags>
+    <string>Field</string>
+    <string>Textures</string>
+    <string>HD</string>
+  </Tags>
+</Mod>
