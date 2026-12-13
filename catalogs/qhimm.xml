@@ -2465,13 +2465,13 @@ Full retro-modern ESUI theme (Requires Enhanced Stock UI).&#xD;
       <DonationLink>https://ko-fi.com/odysseus77777</DonationLink>
       <LatestVersion>
         <Link>iros://Url/https$strifeisrife.7thheaven.rocks//FFVII%20Shinra%20Archaeology%20Cut.iro</Link>
-        <Link>iros://GDrive/1ZL8dYQ7RGSZKLrQNKHnR4Z4Md3LFsH2h</Link>
-        <Version>1.5</Version>
-        <ReleaseDate>2026-12-04</ReleaseDate>
+        <Link>iros://GDrive/1R4R5iy_LljvhfIAszKTxxsQAgXu2MP9Z</Link>
+        <Version>1.51</Version>
+        <ReleaseDate>2026-12-13</ReleaseDate>
         <CompatibleGameVersions>All</CompatibleGameVersions>
         <PreviewImage>https://i.imgur.com/p2BdqVo.jpeg</PreviewImage>
-        <ReleaseNotes>Major content update. See ReadMe.</ReleaseNotes>
-        <DownloadSize>1083432</DownloadSize>
+        <ReleaseNotes>Fixed crash with soft reseting. Added new features for use with 7H's PSX mode.</ReleaseNotes>
+        <DownloadSize>1084517</DownloadSize>
       </LatestVersion>
       <Name>[Tsunamods] Shinra Archaeology Cut</Name>
       <Category>Gameplay</Category>
