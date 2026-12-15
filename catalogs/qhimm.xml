@@ -2700,5 +2700,29 @@ E.g., Bolt2 = Thundara</Description>
         <string>Miscellaneous</string>
       </Tags>
     </Mod>
+    <Mod>
+      <ID>97392907-dd68-4710-9420-b34dec392336</ID>
+      <Author>オデュッセウス, ターコイズハンマー</Author>
+      <Link>https://shinraarchaeology.com/retransmod.html</Link>
+      <DonationLink>https://ko-fi.com/odysseus77777</DonationLink>
+      <LatestVersion>
+        <Link>iros://GDrive/1M2Zi2HH3H7LLpPteimGw3tJ3ItNDAhqz</Link>
+        <Link>iros://Url/https$strifeisrife.7thheaven.rocks//shinra_archaeology_cut_JP.iro</Link>
+        <Version>1.0</Version>
+        <ReleaseDate>2026-12-14</ReleaseDate>
+        <CompatibleGameVersions>All</CompatibleGameVersions>
+        <GameLanguage>JA</GameLanguage>
+        <PreviewImage>https://i.imgur.com/DgVp5Wd.png</PreviewImage>
+        <ReleaseNotes>初回リリース</ReleaseNotes>
+        <DownloadSize>643466</DownloadSize>
+      </LatestVersion>
+      <Name>[TSUNAMODS]　神羅考古学部門版</Name>
+      <Category>Gameplay</Category>
+      <Description>このMODは、製品版でボツになった数多くのイベント、マップ、モーション、台詞を復元します。また、ほとんど使用されなかったゲーム本来の顔アニメーションシステムも再実装されています（デフォルトで有効）。その他にも、さまざまなカスタマイズオプションや追加機能が用意されています（MOD設定を参照してください）。 
+注： 進行に困った場合は、readmeにウォールマーケットに関するガイドが用意されています。</Description>
+      <Tags>
+        <string>Gameplay</string>
+      </Tags>
+    </Mod>
   </Mods>
 </Catalog>
