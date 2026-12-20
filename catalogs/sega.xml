@@ -83,11 +83,11 @@
       <LatestVersion>
         <Link>iros://Url/http$sega.7thheaven.rocks/FF7NT1.5.iro.7z</Link>
         <Link>iros://GDrive/10yCi0IdDnovhaHNq2_wBHb24xDn0w--m</Link>
-        <Version>1.596</Version>
-        <ReleaseDate>2026-11-27</ReleaseDate>
+        <Version>1.597</Version>
+        <ReleaseDate>2026-12-20</ReleaseDate>
         <CompatibleGameVersions>All</CompatibleGameVersions>
         <PreviewImage>https://img.tedomum.net/data/main-0f7079.png</PreviewImage>
-        <ReleaseNotes>Added missing battle model, updated compat to prevent Ninostyle overwriting 1.5 battle models with 2.0 equivalents</ReleaseNotes>
+        <ReleaseNotes>Fixed hext clash with ESUI</ReleaseNotes>
         <DownloadSize>163670</DownloadSize>
       </LatestVersion>
       <Name>New Threat 1.5</Name>
