@@ -4,13 +4,13 @@
   <Author>Kuraudo</Author>
   <Link>https://forums.qhimm.com/index.php?topic=21345.0</Link>
   <LatestVersion>
-    <Link>iros://GDrive/123A6lrOa1SkeP8n51tOJRyO3zYR55MNz</Link>
+    <Link>iros://GDrive/1n-RBlGlAF_Dpzid3zsCORrVw-6-8NIwh</Link>
     <Version>2.02</Version>
     <ReleaseDate>2026-12-20</ReleaseDate>
     <CompatibleGameVersions>All</CompatibleGameVersions>
     <PreviewImage>https://i.imgur.com/9QHdwR7.jpeg</PreviewImage>
     <ReleaseNotes>Added/updated Cloud Knee Fix; aligned Pixelback after PSX Mode update; updated SYW Battle and Spell fix; fixed Diamond Weapon option; added extra compatibility layer for title screen music (OGG or VGMStream).</ReleaseNotes>
-    <DownloadSize>142166</DownloadSize>
+    <DownloadSize>145460</DownloadSize>
   </LatestVersion>
   <Name>Nitpick</Name>
   <Category>User Interface</Category>
