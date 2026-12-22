@@ -4,20 +4,18 @@
   <Author>Kuraudo</Author>
   <Link>https://forums.qhimm.com/index.php?topic=21345.0</Link>
   <LatestVersion>
-    <Link>iros://GDrive/1KQAlp4n_4TIusR67IJRCf5B8tTW5knLL</Link>
-    <Version>2.01</Version>
-    <ReleaseDate>2026-12-10</ReleaseDate>
+    <Link>iros://GDrive/1n-RBlGlAF_Dpzid3zsCORrVw-6-8NIwh</Link>
+    <Version>2.02</Version>
+    <ReleaseDate>2026-12-20</ReleaseDate>
     <CompatibleGameVersions>All</CompatibleGameVersions>
     <PreviewImage>https://i.imgur.com/9QHdwR7.jpeg</PreviewImage>
-    <ReleaseNotes>Added SYW Unified Battle and Spell Textures fix.</ReleaseNotes>
-    <DownloadSize>123440</DownloadSize>
+    <ReleaseNotes>Added/updated Cloud Knee Fix; aligned Pixelback after PSX Mode update; updated SYW Battle and Spell fix; fixed Diamond Weapon option; added extra compatibility layer for title screen music (OGG or VGMStream).</ReleaseNotes>
+    <DownloadSize>145460</DownloadSize>
   </LatestVersion>
   <Name>Nitpick</Name>
   <Category>User Interface</Category>
-  <Description>This mod gives you access to some niche options and fixes a few minor details. These include fixes for Seventh Heaven bar sign, Midgar 5 truck label, Sector 5 gate number, Corel prison sign, black materia shape, Red XIII's portrait, etc. It also offers a range of add-ons, including options to change the title screen and credits screen backgrounds, the latter as a homage to the original disc change screen, listen to music on the title screen, and more!&#xD; 
-    -Currently only works with Canary. Update it in 7H General Settings, 7H/FFNx, Canary, Save&#xD;
-    -Background fixes are now compatible with the Cosmos Limit Break mod&#xD;
-	  Additional Authors: Aavock, Cae Lumen, Satsuki, L@zar0, Kaldarasha, Grimmy</Description>
+  <Description>This mod gives you access to some niche options and fixes a few minor details. These include fixes for Seventh Heaven bar sign, Midgar 5 truck label, Sector 5 gate number, Corel prison sign, black materia shape, Red XIII's portrait, etc. It also offers a range of add-ons, including options to change the title screen and credits screen backgrounds, the latter as a homage to the original disc change screen, listen to music on the title screen, and more!&#xD;
+    Additional Authors: Aavock, Cae Lumen, Satsuki, L@zar0, Kaldarasha + ReadMe for Full Credits</Description>
   <Tags>
     <string>Nitpick</string>
     <string>User Interface</string>
