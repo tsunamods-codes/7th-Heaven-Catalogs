@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<Mod>
+  <ID>1c2e83d2-39d0-4d40-9afe-1f8e88920bc3</ID>
+  <Author>InkBlack</Author>
+  <LatestVersion>
+    <Link>iros://GDrive/19BmoqT-srCoKuPfhujuX4AGmoGaqOqUY</Link>
+    <Version>1.00</Version>
+    <ReleaseDate>2026-12-22</ReleaseDate>
+    <CompatibleGameVersions>All</CompatibleGameVersions>
+    <PreviewImage>https://staticdelivery.nexusmods.com/mods/790/images/185/185-1797951488-1178832713.png</PreviewImage>
+    <ReleaseNotes>Initial release: Highwind Bridge Clouds, Nibelheim Photo, Hill Scene, Chocobo Racing, Chocobo Racing Bookie, Truck Scene, North Crater, and Sector 5 Slum Background. Requires FFNx v1.26+.</ReleaseNotes>
+    <DownloadSize>1342696</DownloadSize>
+  </LatestVersion>
+  <Name>InkBlack's Widescreens and Remasters</Name>
+  <Category>Field Textures</Category>
+  <GameLanguage>ANY</GameLanguage>
+  <Description>Select widescreen field scenes and texture remasters meant to sit above large field packs. Override included scenes when placed higher in load order; disable any scene you prefer from another pack. Requires FFNx v1.26+.</Description>
+  <Tags>
+    <string>Field Textures</string>
+    <string>Backgrounds</string>
+    <string>Widescreen</string>
+  </Tags>
+</Mod>
