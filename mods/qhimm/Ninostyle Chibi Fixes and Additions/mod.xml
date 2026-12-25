@@ -4,14 +4,13 @@
   <Author>htp314</Author>
   <Link></Link>
   <LatestVersion>
-    <Link>iros://GDrive/1I0VWTyk8fPLR5gNHQ5QyteKt9gbqTdnu</Link>
-    <Version>2.7</Version>
-    <ReleaseDate>2026-11-17</ReleaseDate>
+    <Link>iros://GDrive/1lMRnwvyDB9y6mV0_SQ2b8Y3W8MupdqEu</Link>
+    <Version>2.8</Version>
+    <ReleaseDate>2026-12-23</ReleaseDate>
     <CompatibleGameVersions>All</CompatibleGameVersions>
     <PreviewImage></PreviewImage>
-    <ReleaseNotes>Fixed culling issues with some models.&#xD;
-Updated Sailor Barret model.</ReleaseNotes>
-    <DownloadSize>202421</DownloadSize>
+    <ReleaseNotes>Fixed the light bulb head issues with some models.</ReleaseNotes>
+    <DownloadSize>208004</DownloadSize>
   </LatestVersion>
   <Name>Ninostyle Chibi Fixes and Additions</Name>
   <GameLanguage>ANY</GameLanguage>
