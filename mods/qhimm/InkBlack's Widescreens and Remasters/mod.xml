@@ -13,6 +13,7 @@
   </LatestVersion>
   <Name>InkBlack's Widescreens and Remasters</Name>
   <Category>Field Textures</Category>
+  <GameLanguage>ANY</GameLanguage>
   <Description>Select widescreen field scenes and texture remasters meant to sit above large field packs. Override included scenes when placed higher in load order; disable any scene you prefer from another pack. Requires FFNx v1.26+.</Description>
   <Tags>
     <string>Field Textures</string>
