@@ -4,18 +4,18 @@
   <Author>InkBlack</Author>
   <Link>https://www.nexusmods.com/profile/inkblack85/mods?gameId=790</Link>
   <LatestVersion>
-    <Link>iros://GDrive/19BmoqT-srCoKuPfhujuX4AGmoGaqOqUY</Link>
-    <Version>1.00</Version>
-    <ReleaseDate>2026-12-22</ReleaseDate>
+    <Link>iros://GDrive/1WMi6OwWLtf3rHCbGD7oPL2CjN-LzDUnY</Link>
+    <Version>1.10</Version>
+    <ReleaseDate>2027-01-01</ReleaseDate>
     <CompatibleGameVersions>All</CompatibleGameVersions>
     <PreviewImage>https://staticdelivery.nexusmods.com/mods/790/images/185/185-1797951488-1178832713.png</PreviewImage>
-    <ReleaseNotes>Initial release: Highwind Bridge Clouds, Nibelheim Photo, Hill Scene, Chocobo Racing, Chocobo Racing Bookie, Truck Scene, North Crater, and Sector 5 Slum Background. Requires FFNx v1.26+.</ReleaseNotes>
-    <DownloadSize>1342696</DownloadSize>
+    <ReleaseNotes>v1.10: Added Final Descent, Honeybee Dressingroom, Honeybee Foyer, Honeybee Peeper, and Shinra Pan Fix alongside Initial release v1.0: Highwind Bridge Clouds, Nibelheim Photo, Hill Scene, Chocobo Racing, Chocobo Racing Bookie, Truck Scene, North Crater, and Sector 5 Slum Background. Requires FFNx v1.26+.</ReleaseNotes>
+    <DownloadSize>3382333</DownloadSize>
   </LatestVersion>
   <Name>InkBlack's Widescreens and Remasters</Name>
   <Category>Field Textures</Category>
   <GameLanguage>ANY</GameLanguage>
-  <Description>Select widescreen field scenes and texture remasters meant to sit above large field packs. Override included scenes when placed higher in load order; disable any scene you prefer from another pack. Requires FFNx v1.26+.</Description>
+  <Description>Some select widescreen field scenes and texture remasters meant to sit above large field packs. This mod is meant to have priority; just disable any scene you prefer from another pack. Requires FFNx v1.26+.</Description>
   <Tags>
     <string>Field Textures</string>
     <string>Backgrounds</string>
