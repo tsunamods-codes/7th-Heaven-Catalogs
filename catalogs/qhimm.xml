@@ -2220,7 +2220,6 @@ Requires Enhanced Stock UI&#xD;
         <Version>1.22</Version>
         <ReleaseDate>2026-11-07</ReleaseDate>
         <CompatibleGameVersions>All</CompatibleGameVersions>
-        <GameLanguage>ANY</GameLanguage>
         <PreviewImage>https://i.imgur.com/gLNj138.png</PreviewImage>
         <ReleaseNotes>Update for Echo-S fixes</ReleaseNotes>
         <DownloadSize>363000</DownloadSize>
@@ -2237,6 +2236,7 @@ Requires Enhanced Stock UI&#xD;
   -Shuffles sounds so repeating sounds don't sound the same.&#xD;
   -3 selectable menu sound sets.&#xD;
       </Description>
+      <GameLanguage>ANY</GameLanguage>
       <Tags>
         <string>Bonez</string>
         <string>Tsunamods</string>
